@@ -6,8 +6,8 @@ Repository resmi untuk distribusi file APK rilis **Tank Wars**, game artileri ta
 
 ## Download
 
-* **Versi Terbaru (Direct Download):** [Download game.apk](https://github.com/alvinumam/tank.wars.online/releases/latest/download/game.apk)
-* **Semua Versi & Riwayat Update:** [Halaman Releases](https://github.com/alvinumam/tank.wars.online/releases)
+* **Versi Terbaru (Direct Download):** [Download game.apk](https://github.com/alvinumam/tank-wars/releases/latest/download/game.apk)
+* **Semua Versi & Riwayat Update:** [Halaman Releases](https://github.com/alvinumam/tank-wars/releases)
 
 Link download di atas selalu mengarah otomatis ke versi APK paling baru tanpa perlu mengganti alamat.
 
