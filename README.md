@@ -6,7 +6,7 @@ Repository resmi untuk distribusi file APK rilis **Tank Wars**, game artileri ta
 
 ## Download
 
-* **Versi Terbaru (Direct Download):** [Download game.apk](https://github.com/alvinumam/tank-wars/releases/latest/download/game.apk)
+* **Versi Terbaru (Direct Download):** [Download Tank.Wars.online.apk](https://github.com/alvinumam/tank-wars/releases/latest/download/Tank.Wars.online.apk)
 * **Semua Versi & Riwayat Update:** [Halaman Releases](https://github.com/alvinumam/tank-wars/releases)
 
 Link download di atas selalu mengarah otomatis ke versi APK paling baru tanpa perlu mengganti alamat.
@@ -20,15 +20,15 @@ Link download di atas selalu mengarah otomatis ke versi APK paling baru tanpa pe
 
 ## Cara Instal di Android
 
-1. Klik link **Download game.apk** di bagian atas lalu tunggu hingga unduhan selesai.
-2. Buka file `game.apk` dari notifikasi atau aplikasi pengelola file.
+1. Klik link **Download Tank.Wars.online.apk** di bagian atas lalu tunggu hingga unduhan selesai.
+2. Buka file `Tank.Wars.online.apk` dari notifikasi atau aplikasi pengelola file.
 3. Jika muncul peringatan keamanan, izinkan opsi **Instal dari sumber tidak dikenal** untuk Chrome atau pengelola file yang digunakan.
 4. Ketuk **Instal** dan tunggu proses selesai.
 5. Untuk pembaruan versi berikutnya, langsung instal APK terbaru di atas versi lama agar data permainan tetap aman.
 
 ## Catatan & Kendala
 
-Jika link versi terbaru menampilkan error 404, pastikan rilis sudah berstatus *Published* di tab **Releases** dan nama file APK yang diunggah tetap `game.apk`.
+Jika link versi terbaru menampilkan error 404, pastikan rilis sudah berstatus *Published* di tab **Releases** dan nama file APK yang diunggah tetap `Tank.Wars.online.apk`.
 
 ---
 
